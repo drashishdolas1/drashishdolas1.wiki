@@ -1,0 +1,13 @@
+Choosing the right cardiac surgeon in Pune is essential for effective diagnosis, successful surgery, and long-term heart health. Heart conditions demand not only advanced medical facilities but also a surgeon with extensive experience, sound judgment, and dedication to patient safety. Dr. Ashish Dolas is a trusted cardiac surgeon in Pune who fulfills all these expectations with excellence.
+
+As a trusted cardiac surgeon in Pune, Dr. Ashish Dolas brings more than 15+ years of experience in heart surgery. He has successfully performed over 1500 open heart surgeries, helping patients overcome serious and life-threatening cardiac conditions. His deep understanding of cardiac anatomy and disease progression allows him to deliver accurate diagnoses and effective surgical solutions.
+
+Dr. Dolas follows a structured and thorough approach to cardiac care. From initial consultation to diagnostic evaluation and surgical planning, every step is carefully managed. He emphasizes patient education, ensuring individuals and their families understand the condition, treatment options, and expected outcomes. This clarity empowers patients to make informed decisions about their health.
+
+As a [**cardiac surgeon in Pune**](https://www.drashishdolas.com/), Dr. Ashish Dolas is known for his precision in complex procedures such as coronary artery bypass grafting, valve surgeries, and open heart operations. He adopts modern surgical methods that enhance safety, reduce surgical stress, and support faster recovery. His experience enables him to handle high-risk cases with confidence and care.
+
+Recovery and rehabilitation are equally important aspects of cardiac treatment. Dr. Dolas provides comprehensive post-surgical guidance, focusing on medication management, dietary adjustments, physical activity, and follow-up care. His proactive approach helps patients regain strength and maintain heart health over the long term.
+
+Patients appreciate his calm demeanor, clear communication, and supportive attitude. He listens carefully, addresses fears, and ensures every patient feels comfortable throughout the treatment journey. This patient-centric mindset has earned him lasting trust and respect in Pune’s medical community.
+
+For those seeking a reliable and experienced cardiac surgeon in Pune, Dr. Ashish Dolas offers a blend of expertise, professionalism, and compassionate care. His commitment to surgical excellence and patient well-being continues to improve countless lives through quality heart treatment.
